@@ -1,8 +1,8 @@
 # Day 26 - shadcn/ui Course Catalog
 
-Repo: ()
+Repo: (https://github.com/Nghia-98/k22-day26-shadcn-course-catalog)
 
-Demo: ()
+Demo: (https://k22-day26-shadcn-course-catalog.vercel.app)
 
 Trang "Danh mục khóa học" dựng bằng shadcn/ui CLI (Vite + TypeScript),
 dùng Button/Card/Input/Label: tìm kiếm theo tên, đăng ký 1 khóa học tại 1
